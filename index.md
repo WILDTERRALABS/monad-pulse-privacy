@@ -76,4 +76,4 @@ If the apps change in a way that affects privacy, we'll update this page and the
 
 ## Contact
 
-Questions about this policy: <wildterralabsllc@gmail.com>
+Questions about this policy: <info@wildterralabs.com>
